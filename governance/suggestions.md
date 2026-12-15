@@ -1,15 +1,16 @@
 # Suggestions
 
 Use one entry per proposed improvement. Mark new entries as pending and record the
-approval decision here before implementing an approved suggestion.
+approval decision before implementing the proposal.
 
 ## Entry template
 
 - Suggestion ID
+- Date
 - Affected requirement
-- Existing problem
-- Proposed improvement
+- Problem
+- Proposed solution
 - Benefits
 - Risks
-- Estimated implementation impact
+- Implementation impact
 - Approval status
